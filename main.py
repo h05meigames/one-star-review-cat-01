@@ -12,9 +12,8 @@ import os
 from pathlib import Path
 
 REVIEW = (
-    "One star. My human's 'office' is a laptop on his lap -- MY lap. "
-    "He types during my naps, ignores my 4 a.m. meetings, and calls "
-    "the keyboard 'work'."
+    "One star. He turned my lap into a desk, types through my naps, "
+    "and takes calls instead of petting me. Treats, now."
 )
 
 
